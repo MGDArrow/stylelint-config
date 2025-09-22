@@ -1,0 +1,25 @@
+{
+  "name": "@mgdarrow/stylelint-config",
+  "version": "1.1.0",
+  "description": "Конфиг для Stylelint от MGDArrow",
+  "keywords": [
+    "MGDArrow"
+  ],
+  "exports": "./index.cjs",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "MGDArrow",
+  "license": "MIT",
+  "peerDependencies": {
+    "stylelint": "^16.24.0",
+    "stylelint-order": "^7.0.0",
+    "stylelint-config-rational-order": "^0.1.2",
+    "stylelint-config-standard-scss": "^16.0.0",
+    "stylelint-config-standard-vue": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MGDArrow/stylelint-config"
+  }
+}
